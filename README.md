@@ -31,9 +31,9 @@ The report's process-flow illustration covers feedstock handling, pretreatment, 
 
 ## Pitch video
 
-Watch the team's project pitch: [BioBlend Pitch Video](pitch/BioBlend_Pitch.mp4).
+Watch the team's project pitch: [BioBlend Pitch Video](pitch/BioBlend_pitch.mp4).
 
-The video is stored in the repository at `pitch/BioBlend_Pitch.mp4`.
+The video is stored in the repository at `pitch/BioBlend_pitch.mp4`.
 
 ## Project work
 
